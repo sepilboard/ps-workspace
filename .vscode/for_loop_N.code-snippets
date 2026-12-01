@@ -25,8 +25,8 @@
     "scope": "cpp",
     "prefix": "search_delta",
     "body": [
-      "int dx[8] = {0, 0, 1, -1, -1, -1, 1, 1}",
-      "int dy[8] = {1, -1, 0, 0, -1, 1, -1, 1}"
+      "int dx[8] = {0, 0, 1, -1, -1, -1, 1, 1};",
+      "int dy[8] = {1, -1, 0, 0, -1, 1, -1, 1};"
     ],
     "description": "C++ competitive programming template"
   },
