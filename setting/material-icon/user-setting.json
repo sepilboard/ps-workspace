@@ -1,0 +1,9 @@
+{
+    "material-icon-theme.folders.associations": {
+        "boj": "../../../../custom/icons/folder-boj",
+        "doj": "../../../../custom/icons/folder-doj",
+        "jungol": "../../../../custom/icons/folder-jungol",
+        "codeforces": "../../../../custom/icons/folder-codeforces",
+        "atcoder": "../../../../custom/icons/folder-atcoder"
+    }
+}
