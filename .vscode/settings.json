@@ -1,6 +1,14 @@
 {
-    "files.exclude": {
-        "**/.gitignore": true
-    }
     // "C_Cpp.errorSquiggles": "disabled"
+
+    // 파일 숨김
+    "files.exclude": {
+        "**/.gitignore": true,
+        "**/.gitattributes": true
+    },
+
+    // tools source path
+    "terminal.integrated.env.windows": {
+        "PATH": "${workspaceFolder}\\tools\\bin;${env:PATH}"
+    }
 }
