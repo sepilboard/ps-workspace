@@ -16,7 +16,7 @@ protected_files = set(config["protected"]["files"])
 for p in ROOT.iterdir():
     if p.is_dir() and p.name in protected_folders:
         continue
-    if p.is_file and p.name in protected_files:
+    if p.is_file() and p.name in protected_files:
         continue
 
     if p.name.startswith(target_prefixes) and p.suffix in target_extensions:

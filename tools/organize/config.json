@@ -1,0 +1,37 @@
+{
+    "platforms": [
+        "boj",
+        "doj",
+        "jungol",
+        "codeforces",
+        "atcoder"
+    ],
+
+    "target extensions": [
+        ".cpp",
+        ".py",
+        ".in",
+        ".out",
+        ".ans"
+    ],
+
+    "protected": {
+        "folders": [
+            "__other-code",
+            ".vscode",
+            ".github",
+            "archive",
+            "obsidian",
+            "setting",
+            "templates",
+            "test",
+            "tools"
+        ],
+
+        "files": [
+            ".git",
+            ".gitignore",
+            ".gitattributes"
+        ]
+    }
+}
